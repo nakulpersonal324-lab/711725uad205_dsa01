@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:49:35Z",
+  "generated_at": "2026-12-16T08:51:05Z",
   "installation_id": "86e7a024-8a64-44d8-b93c-debddbf9b8fc",
   "integrity_flags": [],
-  "log_head_hash": "d6d46a07b08e3da80096ff8c46be966b532b7f9669813cc1331125861d38f34b",
-  "log_head_seq": 57,
-  "previous_commit": "1856c0643f9ab8d1da24adb1ed6f5d91d03fcecb",
-  "previous_snapshot_hash": "b985b86aae827197b927ea61b6198aead7a59f90b33908466d016b2c8788c732",
+  "log_head_hash": "97fa7bb560ff32716b1fd38d6fb9f14af4e415b16c92de220e47f6e8224e750c",
+  "log_head_seq": 58,
+  "previous_commit": "a3a5756b63c5da77c90f045885148f6b954d1599",
+  "previous_snapshot_hash": "83a9033e915253ca0697a407efecbf50063a1b25680763d9ed29d64f5d2e2c25",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "30d85fe0-342b-4474-8f8c-d59373ce0d97",
+  "snapshot_id": "db5a1cd7-7c8f-402c-99d6-4b0ba65464e2",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -307,9 +307,12 @@
           },
           {
             "activity_id": "m3-min-stack",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-predict-queue",
@@ -357,7 +360,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 8,
+        "activities_passed": 9,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m3-stack-queue"
@@ -651,7 +654,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 216
+    "xp_total": 224
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -664,6 +667,7 @@
     "work/m2-pointers-window/m2-pair-target.py",
     "work/m2-pointers-window/m2-valid-palindrome.py",
     "work/m3-stack-queue/m3-fix-queue.py",
+    "work/m3-stack-queue/m3-min-stack.py",
     "work/m3-stack-queue/m3-queue-stacks.py",
     "work/m3-stack-queue/m3-valid-parentheses.py"
   ]
